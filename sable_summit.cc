@@ -2,19 +2,6 @@
 
 namespace sable_summit {
 
-void validate_isbn13_number() {
-    std::string isbn = "9780306406157";
-    int sum = 0;
-    for (std::size_t i = 0; i < isbn.size() && i < 12; ++i) {
-        int digit = isbn[i] - '0';
-        sum += (i % 2 == 0) ? digit : digit * 3;
-    }
-    int expected = (10 - sum % 10) % 10;
-    int actual = isbn.size() == 13 ? isbn[12] - '0' : -1;
-    int result = expected == actual ? 1 : 0;
-    (void)result;
-}
-
 void multiply_matrix_by_vector() {
     std::vector<std::vector<int>> m = {{2, 0, -1, 3}, {1, 4, 2, 0}, {-3, 1, 0, 5}};
     std::vector<int> vec = {1, 2, 3, 4};

@@ -6,7 +6,6 @@
 
 namespace sable_summit {
 
-    void validate_isbn13_number();
     void multiply_matrix_by_vector();
     void count_square_free_up_to();
     void unpack_bcd_digits();
