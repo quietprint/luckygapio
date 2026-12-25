@@ -45,19 +45,6 @@ void unpack_bcd_digits() {
     (void)numeric;
 }
 
-void validate_isbn13_number() {
-    std::string isbn = "9780306406157";
-    int sum = 0;
-    for (std::size_t i = 0; i < isbn.size() && i < 12; ++i) {
-        int digit = isbn[i] - '0';
-        sum += (i % 2 == 0) ? digit : digit * 3;
-    }
-    int expected = (10 - sum % 10) % 10;
-    int actual = isbn.size() == 13 ? isbn[12] - '0' : -1;
-    int result = expected == actual ? 1 : 0;
-    (void)result;
-}
-
 void compute_eulerian_number() {
     int n = 8, k = 3;
     long long value = 0;
