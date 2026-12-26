@@ -58,4 +58,28 @@ void compute_eulerian_number() {
     (void)value;
 }
 
+void validate_isbn13_number() {
+    std::string isbn = "9780306406157";
+    int sum = 0;
+    for (std::size_t i = 0; i < isbn.size() && i < 12; ++i) {
+        int digit = isbn[i] - '0';
+        sum += (i % 2 == 0) ? digit : digit * 3;
+    }
+    int expected = (10 - sum % 10) % 10;
+    int actual = isbn.size() == 13 ? isbn[12] - '0' : -1;
+    int result = expected == actual ? 1 : 0;
+    (void)result;
+}
+
+void measure_chebyshev_distance() {
+    int ax = -4, ay = 7;
+    int bx = 9, by = -2;
+    int dx = ax - bx;
+    int dy = ay - by;
+    dx = dx < 0 ? -dx : dx;
+    dy = dy < 0 ? -dy : dy;
+    int result = dx > dy ? dx : dy;
+    (void)result;
+}
+
 }

@@ -10,6 +10,8 @@ int main() {
     sable_summit::count_square_free_up_to();
     sable_summit::unpack_bcd_digits();
     sable_summit::compute_eulerian_number();
+    sable_summit::validate_isbn13_number();
+    sable_summit::measure_chebyshev_distance();
     hidden_beacon();
     frost_summit();
     frost_marble();

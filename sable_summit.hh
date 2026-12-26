@@ -10,6 +10,8 @@ namespace sable_summit {
     void count_square_free_up_to();
     void unpack_bcd_digits();
     void compute_eulerian_number();
+    void validate_isbn13_number();
+    void measure_chebyshev_distance();
 
 }
 
